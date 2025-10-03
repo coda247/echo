@@ -14,8 +14,8 @@ import (
 
 	"github.com/coda247/echo/pkg/config"
 	"github.com/coda247/echo/pkg/logstream"
+	"github.com/coda247/echo/pkg/vault"
 	"github.com/coda247/echo/types"
-	"github.com/openware/kaigara/pkg/vault"
 	"github.com/openware/pkg/ika"
 )
 

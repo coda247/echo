@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/coda247/echo/pkg/config"
-	"github.com/openware/kaigara/pkg/vault"
+	"github.com/coda247/echo/pkg/vault"
 
 	"strings"
 
